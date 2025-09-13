@@ -1,0 +1,1 @@
+A simple HTML & CSS form for student registration. It collects details like name, contact, gender, address, hobbies, skills, qualification, and district. Styled with CSS for better readability and user-friendly design.
